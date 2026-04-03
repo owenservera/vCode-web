@@ -12,6 +12,7 @@ import ModuleExplorer from '@/components/learning/ModuleExplorer';
 import SubsystemsSection from '@/components/learning/SubsystemsSection';
 import ToolsGallery from '@/components/learning/ToolsGallery';
 import CommandsReference from '@/components/learning/CommandsReference';
+import UseCaseMapping from '@/components/learning/UseCaseMapping';
 import CodePatterns from '@/components/learning/CodePatterns';
 import LearningPaths from '@/components/learning/LearningPaths';
 import TechStackSection from '@/components/learning/TechStackSection';
@@ -42,6 +43,9 @@ export default function VicodeLearningPage() {
         {/* ─── TIER 5: Reference catalogs ─── */}
         <ToolsGallery />
         <CommandsReference />
+
+        {/* ─── TIER 5.5: Use Case Mapping ─── */}
+        <UseCaseMapping />
 
         {/* ─── TIER 6: Patterns & learning ─── */}
         <CodePatterns />

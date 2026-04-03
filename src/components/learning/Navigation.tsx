@@ -13,6 +13,7 @@ import {
   X,
   GitMerge,
   Box,
+  Target,
 } from 'lucide-react';
 
 const navItems = [
@@ -24,6 +25,7 @@ const navItems = [
   { id: 'subsystems', label: 'Systems', icon: Cpu },
   { id: 'tools', label: 'Tools', icon: Code2 },
   { id: 'commands', label: 'Commands', icon: GitBranch },
+  { id: 'usecases', label: 'Use Cases', icon: Target },
   { id: 'patterns', label: 'Patterns', icon: Code2 },
   { id: 'paths', label: 'Learn', icon: GraduationCap },
   { id: 'techstack', label: 'Stack', icon: Server },
