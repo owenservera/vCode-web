@@ -13,6 +13,7 @@ import SubsystemsSection from '@/components/learning/SubsystemsSection';
 import ToolsGallery from '@/components/learning/ToolsGallery';
 import CommandsReference from '@/components/learning/CommandsReference';
 import UseCaseMapping from '@/components/learning/UseCaseMapping';
+import VicodeAdvisorChat from '@/components/learning/VicodeAdvisorChat';
 import CodePatterns from '@/components/learning/CodePatterns';
 import LearningPaths from '@/components/learning/LearningPaths';
 import TechStackSection from '@/components/learning/TechStackSection';
@@ -47,7 +48,10 @@ export default function VicodeLearningPage() {
         {/* ─── TIER 5.5: Use Case Mapping ─── */}
         <UseCaseMapping />
 
-        {/* ─── TIER 6: Patterns & learning ─── */}
+        {/* ─── TIER 7: AI Advisor ─── */}
+        <VicodeAdvisorChat />
+
+        {/* ─── TIER 8: Patterns & learning ─── */}
         <CodePatterns />
         <LearningPaths />
         <TechStackSection />
